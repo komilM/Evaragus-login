@@ -1,0 +1,145 @@
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+
+    .booking {
+        width: 1180px;
+        height: 392px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0px 0px 35px 0px #D4145A40;
+        margin-top: 276px;
+        left: 154px;
+        padding-top: 42px;
+        margin-left: 154px;
+    }
+
+
+    .booking h1 {
+        font-size: 24px;
+        font-weight: 500;
+    }
+
+
+    .forms1 {
+        display: flex;
+        width: 748px;
+        justify-content: space-between;
+        margin-top: 45px;
+        margin-left: 215px;
+    }
+
+
+    .forms input {
+        width: 362px;
+        height: 50px;
+    }
+
+
+    .input1 {
+        width: 749px;
+        height: 81px;
+        margin-top: 17px;
+    }
+
+
+    input {
+        width: 362px;
+        height: 50px;
+        border: 1px solid #A1A1A1;
+        border-radius: 9px;
+        padding-left: 17px;
+        font-size: 14px;
+        font-weight: 300;
+    }
+
+
+    .booking button {
+        display: block;
+        width: 169px;
+        height: 42px;
+        color: white;
+        background: linear-gradient(96.12deg, #D4145A -21.03%, #3D5BF5 103.56%);
+        border: 0px;
+        border-radius: 9px;
+        margin-left: 501px;
+        margin-top: 42px;
+        font-size: 20px;
+        font-weight: 400;
+    }
+
+
+    @media only screen and (max-width: 768px){
+        .forms1{
+            display: inline;
+        }
+
+
+        .booking{
+            max-width: 635px;
+            max-height: 401px;
+            margin-left: 70px;
+        }
+
+
+        .input1 {
+            max-width: 362px;
+            max-height: 50px;
+        }
+
+
+        .forms1 input {
+            margin-top: 17px;
+        }
+
+
+        .input2 {
+            margin-left: -215px;
+        }
+
+
+        .booking button{
+            margin-left: 250px;
+        }
+    }
+
+
+    @media only screen and (max-width: 576px){
+        .forms1{
+            display: inline;
+            border-radius: 9px;
+            max-height: 20px;
+            max-width: 212px;
+        }
+
+
+        .booking{
+            max-width: 635px;
+            max-height: 401px;
+            margin-left: 70px;
+        }
+
+
+        .input1 {
+            max-width: 362px;
+            max-height: 50px;
+        }
+
+
+        .forms1 input {
+            margin-top: 17px;
+        }
+
+
+        .input2 {
+            margin-left: -215px;
+        }
+
+
+        .booking button{
+            margin-left: 250px;
+        }
+    }
